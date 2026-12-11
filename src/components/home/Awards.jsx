@@ -24,11 +24,11 @@ const Awards = () => {
             <div className="absolute inset-0 flex flex-col items-center justify-center z-10 px-4">
                 {/* desktop heading */}
                 <header className="hidden sm:flex 2xl:text-8xl xl:text-7xl lg:text-7xl sm:text-8xl font-saira text-center">
-                    11 WORLDS SPOTS.
+                    12 WORLDS SPOTS.
                 </header>
                 {/* mobile heading */}
                 <header className="sm:hidden font-saira flex-col-centered w-full text-5xl">
-                    11 WORLDS
+                    12 WORLDS
                     <span className="text-7xl">SPOTS</span>
                 </header>
 
