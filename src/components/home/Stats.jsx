@@ -5,7 +5,7 @@ import React from "react";
 const STATS = [
     { value: "5TH", label: "YEAR RUNNING" },
     { value: "250+", label: "TEAMS WORLDWIDE" },
-    { value: "11", label: "WORLDS SPOTS" },
+    { value: "12", label: "WORLDS SPOTS" },
 ];
 
 const Stats = () => {
