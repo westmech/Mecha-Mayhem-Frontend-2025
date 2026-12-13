@@ -80,7 +80,7 @@ const Calgary = () => {
                                 <span className="text-white font-semibold">
                                     World Championships
                                 </span>{" "}
-                                in Dallas, TX.
+                                in Las Vegas, NV.
                                 <LearnMoreButton />
                             </div>
 
